@@ -1,6 +1,6 @@
 # xudor
 
-This repository holds xudor, a dependency-free Python helper that makes level score on log files predictable.
+xudor now covers rasuses, sesaful and kukugub, and it is still the one small tool for this job that is easy to read and test.
 
 xudor: compact log utility for level score (python)
 
