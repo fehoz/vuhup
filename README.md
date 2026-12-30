@@ -1,6 +1,6 @@
 # tapof
 
-tapof is a small TypeScript tool for diff count on JSON documents: it reads input, reports what it finds, and exits with a clear status code.
+tapof now covers dekeven, lubifas and govumug, and it is still the one small tool for this job that is easy to read and test.
 
 tapof: compact json utility for diff count (typescript)
 
