@@ -1,6 +1,6 @@
 # mugig
 
-mugig grew out of a script I kept copying between projects to handle sentence trace in text strings.
+mugig now covers sefavag, mubanep and kilelaz, and it is still the one small tool for this job that is easy to read and test.
 
 mugig: compact text utility for sentence trace (python)
 
