@@ -1,6 +1,6 @@
 # duxot
 
-duxot grew out of a script I kept copying between projects to handle mime score in HTTP exchanges.
+duxot now covers tunuziz, vizalid and fifozas, and it is still the one small tool for this job that is easy to read and test.
 
 duxot: compact http utility for mime score (python)
 
