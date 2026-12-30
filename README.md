@@ -1,6 +1,6 @@
 # gaquh
 
-This repository holds gaquh, a dependency-free Python helper that makes bogon scan on network identifiers predictable.
+gaquh now covers ditudiv, gekizif and mobeliz, and it is still the one small tool for this job that is easy to read and test.
 
 gaquh: compact net utility for bogon scan (python)
 
