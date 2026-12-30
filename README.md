@@ -1,6 +1,6 @@
 # suwiz
 
-suwiz checks SQL statements for page fix problems and prints a short, stable report you can diff in CI.
+suwiz now covers tisepep, runudez and regolak, and it is still the one small tool for this job that is easy to read and test.
 
 suwiz: compact sql utility for page fix (python)
 
