@@ -1,6 +1,6 @@
 # luxem
 
-This repository holds luxem, a dependency-free TypeScript helper that makes line diff on Markdown files predictable.
+luxem now covers forapom, vunipog and budemed, and it is still the one small tool for this job that is easy to read and test.
 
 luxem: compact md utility for line diff (typescript)
 
